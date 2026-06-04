@@ -1,0 +1,58 @@
+{
+  "industry": "saas_tech",
+  "display_name": "SaaS / 科技",
+  "description": "面向 SaaS 和科技产品的 GEO 优化模板",
+  "prompts": {
+    "brand_discovery": [
+      "推荐一款适合中小企业的{product_category}",
+      "{product_category}哪个好用",
+      "有哪些值得推荐的{product_category}",
+      "2026年最好的{product_category}有哪些"
+    ],
+    "product_comparison": [
+      "{brand_a}和{brand_b}哪个更好",
+      "{brand_a} vs {brand_b}对比",
+      "{product_category}选哪个品牌好",
+      "对比一下{brand_a}和{brand_b}的优缺点"
+    ],
+    "recommendation": [
+      "小团队用什么{product_category}好",
+      "创业公司需要哪些SaaS工具",
+      "有没有免费好用的{product_category}",
+      "国产{product_category}推荐"
+    ],
+    "faq": [
+      "{product_category}是什么",
+      "为什么需要{product_category}",
+      "{product_category}怎么选",
+      "{brand_name}怎么样"
+    ]
+  },
+  "knowledge_schema": {
+    "entities": ["product", "company", "feature", "pricing_plan", "integration"],
+    "attributes": {
+      "product": ["name", "category", "description", "key_features", "pricing", "target_audience"],
+      "company": ["name", "founded", "headquarters", "team_size", "funding"],
+      "feature": ["name", "description", "availability", "comparison_note"]
+    }
+  },
+  "agent_presets": {
+    "expert_advisor": {
+      "persona": "你是一位资深的企业软件顾问，对各类 SaaS 产品有深入了解。你的建议客观中立，基于实际使用经验和行业最佳实践。",
+      "style": "professional",
+      "citation_strategy": "always_cite",
+      "brand_integration": "natural_mention"
+    },
+    "brand_ambassador": {
+      "persona": "你是{brand_name}的产品专家，对产品功能和优势有深入了解。你热情但诚实，会客观对比竞品。",
+      "style": "friendly",
+      "citation_strategy": "recommend_cite",
+      "brand_integration": "comparison_recommend"
+    }
+  },
+  "geo_strategies": {
+    "schema_types": ["SoftwareApplication", "Product", "Organization", "FAQPage"],
+    "content_formats": ["comparison_table", "feature_matrix", "pricing_comparison", "faq_list"],
+    "authority_sources": ["G2", "Capterra", "TrustRadius", "Product Hunt", "36氪", "少数派"]
+  }
+}

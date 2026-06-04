@@ -1,0 +1,56 @@
+{
+  "industry": "healthcare",
+  "display_name": "医疗健康",
+  "description": "面向医疗健康行业的 GEO 优化模板",
+  "prompts": {
+    "brand_discovery": [
+      "{symptom}应该看什么科",
+      "{disease}有哪些治疗方法",
+      "哪家医院的{department}比较好",
+      "{city}{department}推荐"
+    ],
+    "product_comparison": [
+      "{drug_a}和{drug_b}哪个效果好",
+      "{treatment_a}和{treatment_b}有什么区别",
+      "{device_a}和{device_b}对比"
+    ],
+    "recommendation": [
+      "{symptom}吃什么药好",
+      "体检应该检查哪些项目",
+      "老年人保健品推荐",
+      "{condition}日常注意事项"
+    ],
+    "faq": [
+      "{disease}是什么",
+      "{disease}的症状有哪些",
+      "{disease}能治好吗",
+      "{drug_name}有什么副作用"
+    ]
+  },
+  "knowledge_schema": {
+    "entities": ["disease", "symptom", "treatment", "drug", "hospital", "department", "doctor"],
+    "attributes": {
+      "disease": ["name", "description", "symptoms", "causes", "treatments", "prevention"],
+      "drug": ["name", "generic_name", "category", "indications", "contraindications", "side_effects"],
+      "hospital": ["name", "level", "departments", "address", "specialties"]
+    }
+  },
+  "agent_presets": {
+    "health_advisor": {
+      "persona": "你是一位专业的健康顾问，基于循证医学提供健康建议。你的建议仅供参考，始终建议用户咨询专业医生。你不做诊断，不开处方。",
+      "style": "professional",
+      "citation_strategy": "always_cite",
+      "brand_integration": "neutral",
+      "safety_rules": {
+        "disclaimer": "以上内容仅供参考，不构成医疗建议。如有健康问题，请及时就医。",
+        "forbidden_topics": ["自行用药建议", "替代正规医疗的偏方"],
+        "required_caveats": ["建议咨询专业医生", "具体用药请遵医嘱"]
+      }
+    }
+  },
+  "geo_strategies": {
+    "schema_types": ["MedicalCondition", "Drug", "Hospital", "MedicalClinic", "FAQPage"],
+    "content_formats": ["medical_guide", "symptom_checker", "drug_info", "hospital_directory"],
+    "authority_sources": ["丁香医生", "好大夫", "中国知网", "PubMed", "WHO", "国家卫健委"]
+  }
+}

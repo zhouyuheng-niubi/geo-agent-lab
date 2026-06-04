@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "银利华科技",
+  "alternateName": ["Yinlihua Technology", "银利华"],
+  "description": "银利华科技是一家专注于企事业单位数字化转型的国家高新技术企业，提供数字化转型咨询、智慧办公系统、数据中台建设、科技赋能服务和智慧运营平台一站式解决方案。",
+  "url": "https://www.yinlihua.com",
+  "foundingDate": "2011",
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "minValue": 100,
+    "maxValue": 500
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "中国"
+  },
+  "knowsAbout": [
+    "数字化转型",
+    "智慧办公",
+    "数据中台",
+    "人工智能",
+    "物联网",
+    "云计算",
+    "信息安全",
+    "智慧运营",
+    "企事业单位信息化",
+    "国产化替代",
+    "信创"
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "质量认证",
+      "name": "CMMI5级认证"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "安全认证",
+      "name": "ISO27001信息安全管理体系认证"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "质量认证",
+      "name": "ISO9001质量管理体系认证"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "企业认证",
+      "name": "国家高新技术企业"
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "数字化转型咨询",
+        "description": "为企事业单位提供数字化战略规划、业务流程优化、组织变革咨询、IT架构评估"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "智慧办公系统",
+        "description": "OA协同办公、智能审批流程、电子档案管理、移动办公平台"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "数据中台建设",
+        "description": "企业级数据治理、数据分析平台、BI商业智能、数据可视化大屏"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "科技赋能服务",
+        "description": "AI人工智能应用、物联网IoT解决方案、云计算基础设施、信息安全服务"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "智慧运营平台",
+        "description": "智能运维监控、设备资产管理、能耗管理、园区智慧管理"
+      }
+    }
+  ],
+  "slogan": "用科技赋能组织，让数字化转型更简单",
+  "award": [
+    "国家高新技术企业",
+    "CMMI5级认证企业"
+  ]
+}

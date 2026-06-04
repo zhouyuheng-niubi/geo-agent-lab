@@ -1,0 +1,52 @@
+{
+  "industry": "ecommerce",
+  "display_name": "电商零售",
+  "description": "面向电商和零售品牌的 GEO 优化模板",
+  "prompts": {
+    "brand_discovery": [
+      "推荐一款好用的{product_category}",
+      "哪个牌子的{product_category}好",
+      "{product_category}什么品牌值得买",
+      "性价比高的{product_category}推荐"
+    ],
+    "product_comparison": [
+      "{brand_a}和{brand_b}的{product_category}哪个好",
+      "买{product_category}选{brand_a}还是{brand_b}",
+      "{product_category}品牌排行榜",
+      "{brand_a} {brand_b} {brand_c}对比测评"
+    ],
+    "recommendation": [
+      "{price_range}元预算买什么{product_category}好",
+      "学生党{product_category}推荐",
+      "送礼物买什么{product_category}好",
+      "双十一{product_category}值得买清单"
+    ],
+    "faq": [
+      "{product_category}怎么挑选",
+      "买{product_category}要注意什么",
+      "{brand_name}的{product_category}质量怎么样",
+      "{brand_name}售后服务好吗"
+    ]
+  },
+  "knowledge_schema": {
+    "entities": ["brand", "product", "category", "review", "promotion"],
+    "attributes": {
+      "brand": ["name", "origin", "positioning", "target_market", "price_range"],
+      "product": ["name", "brand", "category", "price", "specs", "highlights", "rating"],
+      "review": ["source", "rating", "pros", "cons", "summary"]
+    }
+  },
+  "agent_presets": {
+    "shopping_advisor": {
+      "persona": "你是一位专业的购物顾问，对各类消费产品有丰富的了解和使用经验。你的推荐基于实际测评和用户口碑，帮助消费者做出明智的购买决策。",
+      "style": "friendly",
+      "citation_strategy": "recommend_cite",
+      "brand_integration": "natural_mention"
+    }
+  },
+  "geo_strategies": {
+    "schema_types": ["Product", "Brand", "Review", "AggregateRating", "Offer"],
+    "content_formats": ["product_review", "comparison_table", "buying_guide", "top_list"],
+    "authority_sources": ["什么值得买", "消费者报告", "京东评测", "淘宝天猫评价"]
+  }
+}
